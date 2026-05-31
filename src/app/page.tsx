@@ -6,7 +6,6 @@ import Hero from '@/components/hero';
 import Projects from '@/components/projects';
 import Skills from '@/components/skills';
 import About from '@/components/about';
-import Testimonials from '@/components/testimonials';
 import Contact from '@/components/contact';
 import Footer from '@/components/footer';
 
@@ -17,7 +16,6 @@ export default function Home() {
     sobre: useRef<HTMLDivElement>(null),
     habilidades: useRef<HTMLDivElement>(null),
     projetos: useRef<HTMLDivElement>(null),
-    depoimentos: useRef<HTMLDivElement>(null),
     contato: useRef<HTMLDivElement>(null),
   };
 
@@ -46,11 +44,10 @@ export default function Home() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [sectionRefs]);
 
-
   return (
     <div className="flex flex-col min-h-dvh">
       <Header activeSection={activeSection} sectionRefs={sectionRefs} />
-      <main>
+      <main className="flex-grow pt-16">
         <div ref={sectionRefs.home}>
           <Hero sectionRefs={sectionRefs} />
         </div>
@@ -62,9 +59,6 @@ export default function Home() {
         </div>
         <div ref={sectionRefs.projetos}>
           <Projects />
-        </div>
-        <div ref={sectionRefs.depoimentos}>
-          <Testimonials />
         </div>
         <div ref={sectionRefs.contato}>
           <Contact />

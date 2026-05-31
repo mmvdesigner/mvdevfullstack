@@ -14,7 +14,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-card border-t border-border py-8">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid md:grid-cols-3 gap-8 text-muted-foreground">
             <div>
                 <Link href="/" className="text-xl font-bold text-foreground flex items-center space-x-2 mb-4">

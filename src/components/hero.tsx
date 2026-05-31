@@ -27,7 +27,7 @@ export default function Hero({ sectionRefs }: HeroProps) {
       </div>
       
       {/* Hero Content */}
-      <div className="container mx-auto px-4 z-10">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 z-10 w-full">
         <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="text-center md:text-left">
                 <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight">

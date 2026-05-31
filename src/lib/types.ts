@@ -73,6 +73,10 @@ export interface PortfolioData {
                 title: string;
                 tools: string[];
             };
+            ai_automation: {
+                title: string;
+                tools: string[];
+            };
         };
     };
     projects: {
@@ -107,19 +111,6 @@ export interface PortfolioData {
                 items: string[];
             };
             technologies: string[];
-        }[];
-    };
-    testimonials: {
-        title: string;
-        description: string;
-        testimonials: {
-            id: number;
-            name: string;
-            title: string;
-            quote: string;
-            avatarUrl: string;
-            rating: number;
-            hint: string;
         }[];
     };
     contact: {

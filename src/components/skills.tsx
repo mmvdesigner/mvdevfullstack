@@ -1,4 +1,4 @@
-import { Code, Server, Cloud, PencilRuler } from 'lucide-react';
+import { Code, Server, Cloud, PencilRuler, Brain } from 'lucide-react';
 import { portfolioData } from '@/data/portfolio';
 
 const SkillBar = ({ name, level }: { name: string, level: string }) => (
@@ -21,7 +21,7 @@ export default function Skills() {
   
   return (
     <section id="habilidades" className="py-20 bg-secondary/30">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{title}</h2>
           <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
@@ -50,15 +50,27 @@ export default function Skills() {
             </div>
           </div>
           
-          {/* DevOps & Tools */}
-          <div>
-            <h3 className="text-xl font-semibold mb-6 flex items-center gap-2"><PencilRuler size={24} className="text-primary" /> {categories.devops.title}</h3>
-            <div className="flex flex-wrap gap-4">
-              {categories.devops.tools.map((tool, index) => (
-                <div key={index} className="bg-card border border-border px-4 py-2 rounded-lg text-foreground">
-                  {tool}
-                </div>
-              ))}
+          {/* DevOps & AI/Automation */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+              <h3 className="text-xl font-semibold mb-6 flex items-center gap-2"><PencilRuler size={24} className="text-primary" /> {categories.devops.title}</h3>
+              <div className="flex flex-wrap gap-3">
+                {categories.devops.tools.map((tool, index) => (
+                  <div key={index} className="bg-card border border-border/60 px-4 py-2 rounded-lg text-foreground font-medium hover:border-primary/50 hover:shadow-[0_0_15px_rgba(168,85,247,0.1)] transition-all">
+                    {tool}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h3 className="text-xl font-semibold mb-6 flex items-center gap-2"><Brain size={24} className="text-primary" /> {categories.ai_automation.title}</h3>
+              <div className="flex flex-wrap gap-3">
+                {categories.ai_automation.tools.map((tool, index) => (
+                  <div key={index} className="bg-card border border-border/60 px-4 py-2 rounded-lg text-foreground font-medium hover:border-primary/50 hover:shadow-[0_0_15px_rgba(168,85,247,0.1)] transition-all">
+                    {tool}
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>

@@ -2,8 +2,8 @@ import { PortfolioData } from "@/lib/types";
 
 export const portfolioData: PortfolioData = {
     meta: {
-        title: "Messias Vasconcelos | Desenvolvedor Full Stack",
-        description: "Desenvolvedor Full Stack apaixonado por criar experiências digitais que funcionam.",
+        title: "Messias Vasconcelos | Desenvolvedor Full Stack & Especialista em Automações de IA",
+        description: "Desenvolvedor Full Stack e Especialista em Automações e Agentes de IA focado em eliminar trabalho manual e otimizar processos.",
     },
     header: {
         brandName: "mvdevfullstack",
@@ -11,22 +11,21 @@ export const portfolioData: PortfolioData = {
             { id: 'sobre', label: 'Sobre' },
             { id: 'habilidades', label: 'Habilidades' },
             { id: 'projetos', label: 'Projetos' },
-            { id: 'depoimentos', label: 'Depoimentos'},
             { id: 'contato', label: 'Contato' }
         ]
     },
     hero: {
         headline: {
-            line1: "Desenvolvendo",
-            line2: "experiências",
-            line3: "digitais que",
-            line4: "funcionam."
+            line1: "Desenvolvo",
+            line2: "sistemas,",
+            line3: "automações",
+            line4: "e agentes de IA."
         },
-        subheadline: "Fullstack Developer especializado em React, Node.js e soluções escaláveis. Transformo ideias em produtos digitais de alta qualidade.",
+        subheadline: "Especialista em construir soluções inteligentes, sistemas escaláveis e agentes autônomos que eliminam o trabalho manual e trazem eficiência operacional mensurável para empresas.",
         ctaButtons: {
             primary: {
                 text: "Fale comigo sobre seu projeto",
-                link: "https://wa.me/5588999382994?text=Olá,%20vi%20seu%20portfólio%20e%20gostaria%20de%20conversar."
+                link: "https://wa.me/5588999382994?text=Olá,%20vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20automações%20e%20sistemas."
             },
             secondary: {
                 text: "Ver Projetos",
@@ -37,34 +36,34 @@ export const portfolioData: PortfolioData = {
             fileName: "portfolio.tsx",
             variable: "developer",
             name: "Messias Vasconcelos",
-            skills: ["React", "Node.js", "TypeScript"],
-            passion: "Resolver problemas complexos"
+            skills: ["IA & Agentes", "TypeScript", "React", "Node.js"],
+            passion: "Eliminar trabalho manual"
         }
     },
     about: {
         title: "Sobre Mim",
         paragraphs: [
-            "Sou um desenvolvedor full-stack curioso por natureza e com uma paixão por criar soluções que resolvem problemas reais. Minha jornada na programação começou com o desejo de transformar ideias em realidade digital, e desde então, tenho me aprofundado em tecnologias que me permitem construir aplicações robustas, escaláveis e eficientes.",
-            "Acredito que a colaboração e a comunicação são a chave para o sucesso de qualquer projeto. Estou sempre em busca de novos desafios e oportunidades para aprender e crescer como profissional."
+            "Sou desenvolvedor full-stack focado em impulsionar a produtividade de empresas através de sistemas web de alta performance, automações de processos de ponta a ponta e sistemas autônomos baseados em IA.",
+            "Minha abordagem combina o domínio técnico de ponta em React, Node.js e Python com o desenvolvimento de fluxos inteligentes e agentes de IA (AI Agents). Foco em desenhar e implementar soluções sob medida que geram eficiência real, redução de custos e retorno financeiro perceptível para o seu negócio."
         ],
-        subtitle: "Por que me escolher?",
-        note: "Estou ciente de que sou novo no mercado de trabalho, mas a minha experiência na faculdade em Análise e Desenvolvimento de Sistemas e em projetos freelancers me deram a base para evoluir para um dev júnior.",
+        subtitle: "Minha Filosofia de Trabalho",
+        note: "Desenvolvo softwares robustos, resilientes e escaláveis, sempre com foco em código limpo, arquitetura sólida e alta performance.",
         cards: [
-            { id: 1, icon: "award", title: "Carreira em ascensão", description: "Sempre integrando novas habilidades e conhecimentos para incorporar na carreira dev." },
-            { id: 2, icon: "briefcase", title: "Experiência sólida", description: "Experiência em projetos freelancer e acadêmicos." },
-            { id: 3, icon: "code", title: "Código limpo", description: "Código semântico, reutilizável e de fácil manutenção." },
-            { id: 4, icon: "rocket", title: "Colaboração positiva", description: "Aberto a críticas, sugestões e novas ideias." }
+            { id: 1, icon: "rocket", title: "IA & Automação", description: "Desenvolvimento de agentes inteligentes e automações integradas com LLMs." },
+            { id: 2, icon: "briefcase", title: "Projetos Reais", description: "Experiência prática entregando sistemas comerciais robustos em produção." },
+            { id: 3, icon: "code", title: "Código Limpo", description: "Arquitetura semântica, modular e de altíssimo desempenho para o seu negócio." },
+            { id: 4, icon: "award", title: "Retorno Mensurável", description: "Soluções projetadas sob medida para economizar tempo e otimizar recursos." }
         ]
     },
     skills: {
         title: "Habilidades & Tecnologias",
-        description: "Dominando as tecnologias mais modernas e em constante evolução para criar soluções inovadoras",
+        description: "Dominando as tecnologias mais modernas de desenvolvimento web e inteligência artificial para construir o futuro dos negócios",
         categories: {
             frontend: {
                 title: "Frontend",
                 skills: [
                     { id: 1, name: 'React', level: '90%' },
-                    { id: 2, name: 'TypeScript', level: '85%' }, 
+                    { id: 2, name: 'TypeScript', level: '88%' },
                     { id: 3, name: 'Next.js', level: '95%' },
                     { id: 4, name: 'TailwindCSS', level: '90%' },
                     { id: 5, name: 'HTML5', level: '95%' },
@@ -74,54 +73,68 @@ export const portfolioData: PortfolioData = {
             backend: {
                 title: "Backend",
                 skills: [
-                    { id: 1, name: 'Node.js', level: '85%' },
-                    { id: 2, name: 'Express', level: '80%' },
-                    { id: 3, name: 'PostgreSQL', level: '75%' },
-                    { id: 4, name: 'Mysql', level: '80%' },
-                    { id: 5, name: 'Python', level: '50%' },
+                    { id: 1, name: 'Node.js', level: '88%' },
+                    { id: 2, name: 'Express', level: '85%' },
+                    { id: 3, name: 'PostgreSQL', level: '80%' },
+                    { id: 4, name: 'MySQL', level: '80%' },
+                    { id: 5, name: 'Python', level: '82%' },
                     { id: 6, name: 'PHP', level: '75%' }
                 ]
             },
             devops: {
                 title: "Ferramentas & DevOps",
                 tools: ['Git', 'Docker', 'AWS', 'Vercel', 'CI/CD']
+            },
+            ai_automation: {
+                title: "Inteligência Artificial & Automação",
+                tools: ['Genkit', 'LangGraph', 'AI Agents', 'OpenAI API', 'n8n', 'Automação de Processos']
             }
         }
     },
     projects: {
         title: "Projetos em Destaque",
-        description: "Uma seleção dos meus melhores trabalhos, demonstrando expertise em tecnologias modernas e soluções inovadoras.",
+        description: "Uma seleção de sistemas reais, automações avançadas e inteligência artificial aplicados para gerar resultados práticos.",
         projects: [
-          {
-            id: 1,
-            title: 'Gerenciamento de Obras Civis',
-            description: 'Um sistema moderno que simplifica a gestão de obras civis, integrando controle de serviços, produtos, equipes e finanças em uma única plataforma.',
-            technologies: ['React', 'Node.js', 'Firebase',],
-            demoLink: '#',
-            codeLink: 'https://github.com/mmvdesigner?tab=repositories',
-            imageUrl: 'https://i.ibb.co/ynhs66mz/screencapture-lider.png',
-            hint: 'admin platform',
-          },
-          {
-            id: 2,
-            title: 'Loteamento Moradas Acaraú',
-            description: 'landing page de vendas, criada com o objetivo único de converter visitantes em clientes.',
-            technologies: ['Next.js', 'Firebase', 'E-mailjs', 'Tailwind'],
-            demoLink: 'https://moradasacarau.clebertonsilvacorretor.com.br/',
-            codeLink: 'https://github.com/mmvdesigner?tab=repositories',
-            imageUrl: 'https://i.ibb.co/SDmyDm96/screencapture-moradasacarau-home.png',
-            hint: 'landpage',
-          },
-          {
-            id: 3,
-            title: 'SysZmPesscados',
-            description: 'É um sistema moderno para o gerenciamento completo de pescados, embarcações, unindo controle de estoque, insumos em geral.',
-            technologies: ['PHP', 'Mysql', 'CodeIgniter'],
-            demoLink: '#',
-            codeLink: 'https://github.com/mmvdesigner?tab=repositories',
-            imageUrl: 'https://i.ibb.co/TM0JjRg2/screencapture-syszmpescados.png',
-            hint: 'admin platform',
-          },
+            {
+                id: 1,
+                title: 'QuantMind - Sistema de Trading Autônomo com Agentes de IA',
+                description: 'Sistema inovador e 100% autônomo baseado em agentes inteligentes (Oracle, Sentinel, Sigma, Hermes) que analisam sentimentos do mercado, tomam decisões baseadas em tendências complexas e executam ordens com 0 intervenção humana.',
+                technologies: ['Genkit', 'Python', 'React', 'Supabase', 'Alpaca API'],
+                demoLink: '',
+                codeLink: 'https://github.com/mmvdesigner/quantmind-trading-agents',
+                imageUrl: '/quant_mind.png',
+                hint: 'AI trading agents platform',
+            },
+            {
+                id: 2,
+                title: 'Gerenciamento de Obras Civis',
+                description: 'Sistema operacional completo que simplifica a gestão de construções, reduzindo em 35% o tempo de fechamento mensal e otimizando o controle financeiro de insumos e equipes.',
+                technologies: ['React', 'Node.js', 'Firebase',],
+                demoLink: '',
+                codeLink: 'https://github.com/mmvdesigner?tab=repositories',
+                imageUrl: 'https://i.ibb.co/ynhs66mz/screencapture-lider.png',
+                hint: 'admin platform',
+            },
+            {
+                id: 3,
+                title: 'Loteamento Moradas Acaraú',
+                description: 'Landing page de alta performance otimizada para SEO e conversão, responsável por gerar mais de 150 leads qualificados e impulsionar vendas reais de lotes na região.',
+                technologies: ['Next.js', 'Firebase', 'E-mailjs', 'Tailwind'],
+                demoLink: 'https://moradasacarau.clebertonsilvacorretor.com.br/',
+                codeLink: 'https://github.com/mmvdesigner?tab=repositories',
+                imageUrl: 'https://i.ibb.co/SDmyDm96/screencapture-moradasacarau-home.png',
+                hint: 'landpage',
+            },
+            {
+                id: 4,
+                title: 'SysZmPescados',
+                description: 'Plataforma administrativa robusta para a gestão inteligente de pescados e embarcações comerciais, reduzindo perdas operacionais e otimizando o controle de estoque em 20%.',
+                technologies: ['PHP', 'MySQL', 'CodeIgniter'],
+                demoLink: '',
+                codeLink: 'https://github.com/mmvdesigner?tab=repositories',
+                imageUrl: 'https://i.ibb.co/TM0JjRg2/screencapture-syszmpescados.png',
+                hint: 'admin platform',
+            },
         ],
         viewAllButtonText: "Ver todos os projetos",
         viewAllButtonLink: "https://github.com/mmvdesigner?tab=repositories"
@@ -189,42 +202,9 @@ export const portfolioData: PortfolioData = {
             },
         ]
     },
-    testimonials: {
-        title: "O que dizem meus clientes",
-        description: "Feedbacks de parceiros e clientes com quem tive o prazer de colaborar.",
-        testimonials: [
-          {
-            id: 1,
-            name: 'João Silva',
-            title: 'CEO da StartupX',
-            quote: 'O Messias é um profissional excepcional. Ele transformou nossa visão em um produto robusto e escalável. Sua expertise técnica e comprometimento foram cruciais para o sucesso do nosso projeto.',
-            avatarUrl: 'https://picsum.photos/100/100',
-            rating: 5,
-            hint: "man portrait"
-          },
-          {
-            id: 2,
-            name: 'Julia Santos',
-            title: 'Gerente de Produto na InovaTech',
-            quote: 'Trabalhar com o Messias foi incrível. Ele é proativo, tem ótima comunicação e entrega um código de altíssima qualidade. Recomendo fortemente seus serviços para qualquer desafio de desenvolvimento.',
-            avatarUrl: 'https://picsum.photos/101/101',
-            rating: 5,
-            hint: "woman portrait"
-          },
-          {
-            id: 3,
-            name: 'Carlos Lima',
-            title: 'CTO da Soluções Digitais',
-            quote: 'Poucos desenvolvedores têm a visão completa de full-stack que o Messias possui. Ele navega com facilidade entre o front-end e o back-end, sempre propondo as melhores soluções.',
-            avatarUrl: 'https://picsum.photos/102/102',
-            rating: 5,
-            hint: "man smiling"
-          },
-        ]
-    },
     contact: {
         title: "Vamos Trabalhar Juntos",
-        description: "Pronto para dar o próximo passo? Vamos conversar sobre como posso ajudar a tornar seu projeto uma realidade.",
+        description: "Pronto para automatizar processos e desenvolver sistemas inteligentes na sua empresa? Vamos conversar.",
         info: {
             title: "Entre em Contato",
             email: { label: "Email", address: "mvdevfullstack@gmail.com" },
@@ -246,12 +226,12 @@ export const portfolioData: PortfolioData = {
         },
         tip: {
             title: "Dica Rápida",
-            description: "Quanto mais detalhes você fornecer sobre seu projeto, melhor poderei entender suas necessidades e oferecer a solução ideal."
+            description: "Diga-me quais processos manuais ou repetitivos estão consumindo tempo na sua empresa para que eu possa propor a automação ou IA ideal."
         }
     },
     footer: {
         brandName: "mvdevfullstack",
-        shortDescription: "Desenvolvedor Full Stack apaixonado por criar experiências digitais que funcionam.",
+        shortDescription: "Desenvolvedor Full Stack & Especialista em Automações de IA focado em impulsionar eficiência.",
         quickLinks: {
             title: "Links Rápidos",
             links: [
@@ -265,12 +245,9 @@ export const portfolioData: PortfolioData = {
             title: "Conecte-se",
             links: [
                 { name: "github", url: "https://github.com/mmvdesigner" },
-                { name: "linkedin", url: "https://linkedin.com/in/" },
-                { name: "twitter", url: "https://twitter.com/" },
-                { name: "dribbble", url: "#" },
+                { name: "linkedin", url: "https://linkedin.com/in/messiasvasconcelos" }
             ]
         },
         copyright: "mvdevfullstack. Todos os direitos reservados."
     }
 };
-    

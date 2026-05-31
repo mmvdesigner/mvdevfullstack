@@ -9,7 +9,7 @@ export default function Projects() {
 
   return (
     <section id="projetos" className="py-20">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{title}</h2>
           <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
@@ -61,17 +61,19 @@ export default function Projects() {
                       Ver código
                     </Button>
                   </Link>
-                  <Link 
-                    href={project.demoLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1"
-                  >
-                    <Button className="w-full bg-gradient-to-r from-blue-500 to-primary">
-                      <Eye />
-                      Ver demo
-                    </Button>
-                  </Link>
+                  {project.demoLink && project.demoLink !== '#' && (
+                    <Link 
+                      href={project.demoLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1"
+                    >
+                      <Button className="w-full bg-gradient-to-r from-blue-500 to-primary">
+                        <Eye />
+                        Ver demo
+                      </Button>
+                    </Link>
+                  )}
                 </div>
               </div>
             </div>

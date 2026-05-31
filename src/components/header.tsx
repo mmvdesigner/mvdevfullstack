@@ -27,7 +27,7 @@ export default function Header({ activeSection, sectionRefs }: HeaderProps) {
 
   return (
     <header className="fixed w-full z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
-      <div className="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-4 flex justify-between items-center w-full">
         <Link href="/" className="text-xl font-bold text-foreground flex items-center space-x-2">
           <div className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
             <span className='text-primary'>{'< '}</span>

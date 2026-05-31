@@ -1,7 +1,6 @@
 'use client'
 
 import React, { useState, useRef } from 'react'
-import emailjs from '@emailjs/browser';
 import { Phone, Mail, MapPin, Send } from 'lucide-react'
 import { Button } from './ui/button'
 import { Input } from './ui/input'
@@ -32,25 +31,30 @@ export default function Contact() {
     }
 
     if(formRef.current) {
-        emailjs.sendForm(
-            process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
-            process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
-            formRef.current,
-            process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
-        )
-        .then(() => {
-            setFormSuccess(true);
-            setIsFormSubmitting(false);
-            if (formRef.current) {
-                formRef.current.reset();
-            }
-        }, (error) => {
-            console.log('FAILED...', error.text);
-            toast({
-                title: "Falha no Envio",
-                description: "Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente mais tarde.",
-                variant: "destructive",
+        import('@emailjs/browser').then((emailjs) => {
+            emailjs.default.sendForm(
+                process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
+                process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
+                formRef.current!,
+                process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
+            )
+            .then(() => {
+                setFormSuccess(true);
+                setIsFormSubmitting(false);
+                if (formRef.current) {
+                    formRef.current.reset();
+                }
+            }, (error) => {
+                console.log('FAILED...', error.text);
+                toast({
+                    title: "Falha no Envio",
+                    description: "Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente mais tarde.",
+                    variant: "destructive",
+                });
+                setIsFormSubmitting(false);
             });
+        }).catch((err) => {
+            console.error("Failed to load emailjs", err);
             setIsFormSubmitting(false);
         });
     }
@@ -58,7 +62,7 @@ export default function Contact() {
 
   return (
     <section id="contato" className="py-20">
-      <div className="container mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">{title}</h2>
           <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
