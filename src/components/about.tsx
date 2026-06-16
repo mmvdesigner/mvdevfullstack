@@ -37,7 +37,7 @@ export default function About() {
                         <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-primary to-purple-600 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-1000 group-hover:duration-200"></div>
                         <div className="relative w-44 h-44 rounded-2xl overflow-hidden border border-border bg-card">
                             <Image 
-                                src="/messias.png" 
+                                src="/messias.jpg" 
                                 alt="Messias Vasconcelos"
                                 width={176}
                                 height={176}
