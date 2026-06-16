@@ -1,15 +1,8 @@
 'use server';
 
-/**
- * @fileOverview An AI agent that suggests improvements to a portfolio based on a desired style.
- *
- * - getPortfolioImprovementSuggestions - A function that handles the portfolio improvement suggestion process.
- * - PortfolioImprovementSuggestionsInput - The input type for the getPortfolioImprovementSuggestions function.
- * - PortfolioImprovementSuggestionsOutput - The return type for the getPortfolioImprovementSuggestions function.
- */
-
-import {ai} from '@/ai/genkit';
-import {z} from 'genkit';
+import {generateObject} from 'ai';
+import {google} from '@ai-sdk/google';
+import {z} from 'zod';
 
 const PortfolioImprovementSuggestionsInputSchema = z.object({
   portfolioContent: z
@@ -37,30 +30,17 @@ export type PortfolioImprovementSuggestionsOutput =
 export async function getPortfolioImprovementSuggestions(
   input: PortfolioImprovementSuggestionsInput
 ): Promise<PortfolioImprovementSuggestionsOutput> {
-  return portfolioImprovementSuggestionsFlow(input);
+  const {object} = await generateObject({
+    model: google('gemini-2.0-flash'),
+    schema: PortfolioImprovementSuggestionsOutputSchema,
+    prompt: `You are an AI portfolio assistant. Your task is to provide suggestions on how to improve a portfolio's content to match a desired style.
+
+Current Portfolio Content: ${input.portfolioContent}
+Desired Style: ${input.desiredStyle}
+
+Provide specific and actionable suggestions to improve the portfolio content, such as phrasing, keyword optimization, and overall presentation, so that the portfolio matches the desired style.
+Format the suggestions as a single paragraph.`,
+  });
+
+  return object;
 }
-
-const prompt = ai.definePrompt({
-  name: 'portfolioImprovementSuggestionsPrompt',
-  input: {schema: PortfolioImprovementSuggestionsInputSchema},
-  output: {schema: PortfolioImprovementSuggestionsOutputSchema},
-  prompt: `You are an AI portfolio assistant. Your task is to provide suggestions on how to improve a portfolio's content to match a desired style.
-
-    Current Portfolio Content: {{{portfolioContent}}}
-    Desired Style: {{{desiredStyle}}}
-
-    Provide specific and actionable suggestions to improve the portfolio content, such as phrasing, keyword optimization, and overall presentation, so that the portfolio matches the desired style.
-    Format the suggestions as a single paragraph.`,
-});
-
-const portfolioImprovementSuggestionsFlow = ai.defineFlow(
-  {
-    name: 'portfolioImprovementSuggestionsFlow',
-    inputSchema: PortfolioImprovementSuggestionsInputSchema,
-    outputSchema: PortfolioImprovementSuggestionsOutputSchema,
-  },
-  async input => {
-    const {output} = await prompt(input);
-    return output!;
-  }
-);
