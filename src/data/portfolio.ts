@@ -1,242 +1,372 @@
 import { PortfolioData } from "@/lib/types";
 
+const WHATSAPP = "5588999382994";
+const wa = (text: string) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+
 export const portfolioData: PortfolioData = {
     meta: {
-        title: "Messias Vasconcelos | Desenvolvedor Full Stack & Especialista em Automações de IA",
-        description: "Desenvolvedor Full Stack e Especialista em Automações e Agentes de IA focado em eliminar trabalho manual e otimizar processos.",
+        title: "mvdev | Atendente de IA no WhatsApp e sistemas sob medida",
+        description: "Messias Vasconcelos (mvdev) cria atendentes de IA no WhatsApp que respondem na hora, agendam e chamam sua equipe quando precisa, além de sistemas sob medida para empresas em todo o Brasil.",
+        url: "https://mvdevfullstack.dev.br",
     },
     header: {
         brandName: "mvdevfullstack",
         navItems: [
-            { id: 'sobre', label: 'Sobre' },
-            { id: 'habilidades', label: 'Habilidades' },
+            { id: 'servicos', label: 'Serviços' },
+            { id: 'demos', label: 'Demonstrações' },
+            { id: 'como-funciona', label: 'Como funciona' },
             { id: 'projetos', label: 'Projetos' },
+            { id: 'faq', label: 'Perguntas' },
             { id: 'contato', label: 'Contato' }
-        ]
+        ],
+        cta: {
+            text: "Pedir demonstração",
+            link: wa("Olá, Messias! Vi seu site e quero ver uma demonstração do atendente de IA no WhatsApp para o meu negócio."),
+        },
     },
     hero: {
+        eyebrow: "Atendimento com IA para empresas que vendem pelo WhatsApp",
         headline: {
-            line1: "Desenvolvo",
-            line2: "sistemas,",
-            line3: "automações",
-            line4: "e agentes de IA."
+            line1: "Seu cliente chama às 22h.",
+            line2: "Quem responde?",
+            line3: "A IA responde. Sua equipe fecha.",
         },
-        subheadline: "Especialista em construir soluções inteligentes, sistemas escaláveis e agentes autônomos que eliminam o trabalho manual e trazem eficiência operacional mensurável para empresas.",
+        subheadline: "Eu configuro um atendente de IA no seu WhatsApp que responde na hora, agenda, confirma horários e passa um resumo para sua equipe quando o assunto pede gente de verdade. Sem trocar seu número e sem robô frio falando com seu cliente.",
         ctaButtons: {
             primary: {
-                text: "Fale comigo sobre seu projeto",
-                link: "https://wa.me/5588999382994?text=Olá,%20vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20automações%20e%20sistemas."
+                text: "Ver uma demonstração de 3 minutos",
+                link: wa("Olá, Messias! Quero ver a demonstração de 3 minutos do atendente de IA no WhatsApp."),
             },
             secondary: {
-                text: "Ver Projetos",
-                scrollTo: "projetos"
+                text: "Como funciona",
+                scrollTo: "como-funciona"
             }
         },
-        codeBlock: {
-            fileName: "portfolio.tsx",
-            variable: "developer",
-            name: "Messias Vasconcelos",
-            skills: ["IA & Agentes", "TypeScript", "React", "Node.js"],
-            passion: "Eliminar trabalho manual"
-        }
-    },
-    about: {
-        title: "Sobre Mim",
-        paragraphs: [
-            "Sou desenvolvedor full-stack focado em impulsionar a produtividade de empresas através de sistemas web de alta performance, automações de processos de ponta a ponta e sistemas autônomos baseados em IA.",
-            "Minha abordagem combina o domínio técnico de ponta em React, Node.js e Python com o desenvolvimento de fluxos inteligentes e agentes de IA (AI Agents). Foco em desenhar e implementar soluções sob medida que geram eficiência real, redução de custos e retorno financeiro perceptível para o seu negócio."
+        trustPoints: [
+            "Resposta em segundos, 24h",
+            "Agenda e confirma sozinho",
+            "Chama sua equipe na urgência",
         ],
-        subtitle: "Minha Filosofia de Trabalho",
-        note: "Desenvolvo softwares robustos, resilientes e escaláveis, sempre com foco em código limpo, arquitetura sólida e alta performance.",
-        cards: [
-            { id: 1, icon: "rocket", title: "IA & Automação", description: "Desenvolvimento de agentes inteligentes e automações integradas com LLMs." },
-            { id: 2, icon: "briefcase", title: "Projetos Reais", description: "Experiência prática entregando sistemas comerciais robustos em produção." },
-            { id: 3, icon: "code", title: "Código Limpo", description: "Arquitetura semântica, modular e de altíssimo desempenho para o seu negócio." },
-            { id: 4, icon: "award", title: "Retorno Mensurável", description: "Soluções projetadas sob medida para economizar tempo e otimizar recursos." }
-        ]
+        chatDemo: {
+            title: "Exemplo: urgência odontológica às 22h47",
+            note: "Conversa ilustrativa, com dados fictícios, do fluxo que configuro no piloto.",
+            messages: [
+                { from: "cliente", time: "22:47", text: "Boa noite, estou com uma dor forte no dente desde a tarde. Vocês atendem emergência?" },
+                { from: "ia", time: "22:47", text: "Boa noite! Sinto muito pela dor. Vou te ajudar agora. A dor é em qual lado? Você teve febre ou inchaço?" },
+                { from: "cliente", time: "22:48", text: "Lado direito, sem febre. Está latejando." },
+                { from: "ia", time: "22:48", text: "Entendi. Já avisei o plantão com o seu resumo. Enquanto isso, evite calor no local. O plantão te chama em instantes por aqui." },
+                { from: "equipe", time: "22:51", text: "Olá, aqui é o plantão da clínica. Recebi seu caso. Podemos te atender às 23h30. Consegue vir?" },
+            ],
+        },
     },
-    skills: {
-        title: "Habilidades & Tecnologias",
-        description: "Dominando as tecnologias mais modernas de desenvolvimento web e inteligência artificial para construir o futuro dos negócios",
-        categories: {
-            frontend: {
-                title: "Frontend",
-                skills: [
-                    { id: 1, name: 'React', level: '90%' },
-                    { id: 2, name: 'TypeScript', level: '88%' },
-                    { id: 3, name: 'Next.js', level: '95%' },
-                    { id: 4, name: 'TailwindCSS', level: '90%' },
-                    { id: 5, name: 'HTML5', level: '95%' },
-                    { id: 6, name: 'CSS3', level: '92%' }
-                ]
-            },
-            backend: {
-                title: "Backend",
-                skills: [
-                    { id: 1, name: 'Node.js', level: '88%' },
-                    { id: 2, name: 'Express', level: '85%' },
-                    { id: 3, name: 'PostgreSQL', level: '80%' },
-                    { id: 4, name: 'MySQL', level: '80%' },
-                    { id: 5, name: 'Python', level: '82%' },
-                    { id: 6, name: 'PHP', level: '75%' }
-                ]
-            },
-            devops: {
-                title: "Ferramentas & DevOps",
-                tools: ['Git', 'Docker', 'AWS', 'Vercel', 'CI/CD']
-            },
-            ai_automation: {
-                title: "Inteligência Artificial & Automação",
-                tools: ['Genkit', 'LangGraph', 'AI Agents', 'OpenAI API', 'n8n', 'Automação de Processos']
-            }
-        }
-    },
-    projects: {
-        title: "Projetos em Destaque",
-        description: "Uma seleção de sistemas reais, automações avançadas e inteligência artificial aplicados para gerar resultados práticos.",
-        projects: [
+    services: {
+        title: "Como eu ajudo sua empresa",
+        description: "Três frentes, um objetivo: tirar o trabalho repetitivo das costas da sua equipe e não deixar cliente esperando.",
+        items: [
             {
                 id: 1,
-                title: 'QuantMind - Sistema de Trading Autônomo com Agentes de IA',
-                description: 'Sistema inovador e 100% autônomo baseado em agentes inteligentes (Oracle, Sentinel, Sigma, Hermes) que analisam sentimentos do mercado, tomam decisões baseadas em tendências complexas e executam ordens com 0 intervenção humana.',
-                technologies: ['Genkit', 'Python', 'React', 'Supabase', 'Alpaca API'],
-                demoLink: '',
-                codeLink: 'https://github.com/mmvdesigner/quantmind-trading-agents',
-                imageUrl: '/quant_mind.png',
-                hint: 'AI trading agents platform',
+                icon: "message",
+                title: "Atendente de IA no WhatsApp",
+                audience: "Para clínicas, pet shops, hospitais veterinários e empresas de serviço que recebem cliente pelo WhatsApp.",
+                description: "Um atendente configurado com as regras do seu negócio: responde preço e horário, agenda, confirma, lembra do compromisso e faz triagem antes de chamar sua equipe.",
+                deliverables: [
+                    "Resposta imediata fora do horário",
+                    "Agendamento e confirmação automática",
+                    "Triagem com resumo para a equipe",
+                    "Passagem para humano em urgência ou dúvida sensível",
+                ],
+                ctaText: "Quero ver funcionando",
+                ctaLink: wa("Olá, Messias! Quero ver o atendente de IA no WhatsApp funcionando para o meu negócio."),
+                featured: true,
+                badge: "Piloto com escopo fechado",
             },
             {
                 id: 2,
-                title: 'Gerenciamento de Obras Civis',
-                description: 'Sistema operacional completo que simplifica a gestão de construções, reduzindo em 35% o tempo de fechamento mensal e otimizando o controle financeiro de insumos e equipes.',
-                technologies: ['React', 'Node.js', 'Firebase',],
+                icon: "layout",
+                title: "Sistemas sob medida",
+                audience: "Para empresas que controlam a operação em planilha, caderno ou sistema que não serve mais.",
+                description: "Sistemas web feitos para o seu processo real: gestão, controle financeiro, estoque, equipes e relatórios, com acesso pelo celular e pelo computador.",
+                deliverables: [
+                    "Levantamento do processo atual",
+                    "Sistema web rápido e simples de usar",
+                    "Treinamento da equipe no uso",
+                    "Evolução contínua conforme a operação cresce",
+                ],
+                ctaText: "Conversar sobre meu sistema",
+                ctaLink: wa("Olá, Messias! Quero conversar sobre um sistema sob medida para a minha empresa."),
+            },
+            {
+                id: 3,
+                icon: "workflow",
+                title: "Automação de processos",
+                audience: "Para quem perde horas por semana com tarefa manual repetitiva entre sistemas e planilhas.",
+                description: "Automações que ligam suas ferramentas e executam o repetitivo sozinhas: avisos, relatórios, cadastros, cobranças e integrações com IA quando faz sentido.",
+                deliverables: [
+                    "Mapeamento do gargalo manual",
+                    "Automação com registro do que foi feito",
+                    "Alertas quando algo sai do esperado",
+                    "Documentação simples para sua equipe",
+                ],
+                ctaText: "Mapear meu gargalo",
+                ctaLink: wa("Olá, Messias! Quero mapear um processo manual da minha empresa para automatizar."),
+            },
+        ],
+    },
+    demos: {
+        title: "Veja o atendimento funcionando",
+        description: "Demonstrações curtas, com cenários fictícios, dos fluxos mais pedidos. Peça a do seu segmento e eu te mostro a conversa completa.",
+        items: [
+            {
+                id: 1,
+                segment: "Clínicas odontológicas",
+                title: "Urgência de madrugada com triagem",
+                scenario: "Paciente com dor chama às 2h da manhã. A IA acolhe, pergunta o essencial, classifica a urgência e avisa o plantão com resumo.",
+                steps: ["Acolhimento imediato", "Perguntas de triagem", "Classificação da urgência", "Resumo para o plantão"],
+                ctaLink: wa("Olá, Messias! Quero ver a demonstração de urgência odontológica de madrugada."),
+            },
+            {
+                id: 2,
+                segment: "Pet shops e clínicas veterinárias",
+                title: "Banho, tosa e consulta sem fila no telefone",
+                scenario: "Tutor agenda banho, recebe confirmação e lembrete. Se o caso é emergência, a IA reconhece e chama a equipe na hora.",
+                steps: ["Agendamento guiado", "Confirmação automática", "Lembrete do horário", "Emergência direto para a equipe"],
+                ctaLink: wa("Olá, Messias! Quero ver a demonstração para pet shop e clínica veterinária."),
+            },
+            {
+                id: 3,
+                segment: "Clínicas de estética",
+                title: "Preço e avaliação sem improviso",
+                scenario: "Cliente pergunta preço de procedimento. A IA responde o que pode, agenda a avaliação e não promete valor fechado sem avaliação.",
+                steps: ["Resposta de preço com contexto", "Agendamento de avaliação", "Sem promessa indevida", "Resumo para a consultora"],
+                ctaLink: wa("Olá, Messias! Quero ver a demonstração para clínica de estética."),
+            },
+        ],
+        note: "As demonstrações usam negócios e conversas fictícias. Nenhum dado de cliente real é exposto.",
+    },
+    howItWorks: {
+        title: "Como funciona o piloto",
+        description: "Processo curto, com escopo fechado e você aprovando cada etapa. Nada entra no ar sem teste com a sua equipe.",
+        steps: [
+            {
+                id: 1,
+                title: "Conversa de 15 minutos",
+                description: "Você me conta como o atendimento funciona hoje: horários, serviços, preços que podem ser ditos e o que nunca pode ser prometido.",
+            },
+            {
+                id: 2,
+                title: "Configuração com suas regras",
+                description: "Eu configuro o atendente com o tom da sua empresa, sua agenda e suas regras de passagem para humano.",
+            },
+            {
+                id: 3,
+                title: "Teste com a equipe",
+                description: "Sua equipe conversa com o atendente, aponta ajustes e valida as respostas antes de qualquer cliente ver.",
+            },
+            {
+                id: 4,
+                title: "No ar, com acompanhamento",
+                description: "O atendente começa a responder e eu acompanho as primeiras conversas, ajustando o que for preciso.",
+            },
+        ],
+        aiLimits: {
+            doesTitle: "O que a IA faz bem",
+            does: [
+                "Responder na hora, a qualquer hora",
+                "Agendar, confirmar e lembrar horários",
+                "Responder preço e horário dentro das suas regras",
+                "Fazer triagem e resumir a conversa para a equipe",
+                "Chamar uma pessoa quando o caso pede",
+            ],
+            neverTitle: "O que ela nunca deve fazer",
+            never: [
+                "Diagnosticar ou receitar",
+                "Passar preço fechado sem avaliação quando o caso exige avaliação",
+                "Segurar uma urgência sem chamar gente de verdade",
+                "Fingir ser humano quando o cliente pergunta",
+                "Prometer o que sua empresa não cumpre",
+            ],
+        },
+    },
+    about: {
+        title: "Quem constrói",
+        paragraphs: [
+            "Sou Messias Vasconcelos, desenvolvedor full-stack (mvdev), de Acaraú-CE, atendendo empresas de todo o Brasil de forma remota.",
+            "Construo sistemas para negócios reais: gestão de pescados e embarcações, administração de obras, páginas de captação e automações com IA. Meu trabalho é transformar processo manual e atendimento sobrecarregado em sistema que funciona sozinho, com a equipe humana no comando das decisões.",
+        ],
+        subtitle: "Como eu trabalho",
+        note: "Sem promessa milagrosa: escopo fechado, teste antes de ir ao ar, número só quando dá para comprovar e ajuste contínuo com base nas conversas reais do seu atendimento.",
+        cards: [
+            { id: 1, icon: "rocket", title: "IA com limite claro", description: "Automação configurada com regras do seu negócio e passagem para humano no momento certo." },
+            { id: 2, icon: "briefcase", title: "Sistemas em uso real", description: "Experiência entregando sistemas comerciais para operações que não podem parar." },
+            { id: 3, icon: "code", title: "Código limpo e simples", description: "Arquitetura organizada, fácil de manter e de evoluir sem refazer tudo." },
+            { id: 4, icon: "award", title: "Resultado que dá para medir", description: "Tempo de resposta, agendamentos e conversas resolvidas acompanhados com você." }
+        ]
+    },
+    skills: {
+        title: "Tecnologia a serviço do resultado",
+        description: "Você não precisa entender de tecnologia para contratar. Precisa saber o que cada peça resolve na sua empresa.",
+        groups: [
+            {
+                id: 1,
+                icon: "brain",
+                title: "IA e automação",
+                outcome: "Atendimento que responde, agenda e organiza sem depender de alguém grudado no celular.",
+                tools: ["Agentes de IA", "WhatsApp Business", "OpenAI API", "n8n", "Automações sob medida"],
+            },
+            {
+                id: 2,
+                icon: "code",
+                title: "Sistemas web",
+                outcome: "Telas rápidas no celular e no computador, feitas para a rotina da sua equipe.",
+                tools: ["Next.js", "React", "TypeScript", "TailwindCSS"],
+            },
+            {
+                id: 3,
+                icon: "server",
+                title: "Servidor e dados",
+                outcome: "Informação organizada, segura e disponível quando a operação precisa.",
+                tools: ["Node.js", "Python", "PostgreSQL", "MySQL", "Supabase", "Firebase"],
+            },
+            {
+                id: 4,
+                icon: "cloud",
+                title: "Publicação e suporte",
+                outcome: "Sistema no ar com deploy controlado e acompanhamento depois da entrega.",
+                tools: ["Vercel", "Docker", "GitHub", "CI/CD"],
+            },
+        ],
+    },
+    projects: {
+        title: "Projetos reais",
+        description: "Sistemas construídos para operações de verdade, descritos pelo problema que resolvem, sem número que não dê para sustentar.",
+        projects: [
+            {
+                id: 1,
+                title: 'SysPescados — gestão de pescados e embarcações',
+                problem: 'Controle de estoque, embarcações e movimentações feito de forma manual, com perda de informação entre a operação e o escritório.',
+                solution: 'Plataforma administrativa para registrar entradas, saídas e estoque em um só lugar, com consulta rápida pela equipe.',
+                technologies: ['PHP', 'MySQL', 'CodeIgniter'],
                 demoLink: '',
                 codeLink: 'https://github.com/mmvdesigner?tab=repositories',
-                imageUrl: 'https://i.ibb.co/ynhs66mz/screencapture-lider.png',
-                hint: 'admin platform',
+                imageUrl: '/projects/pescados.png',
+                hint: 'admin platform for fishing business',
+            },
+            {
+                id: 2,
+                title: 'Gestão de obras civis',
+                problem: 'Fechamento mensal de obras lento, com insumos, equipes e custos espalhados em planilhas diferentes.',
+                solution: 'Sistema operacional para centralizar custos, equipes e insumos da obra, com fechamento organizado por período.',
+                technologies: ['React', 'Node.js', 'Firebase'],
+                demoLink: '',
+                codeLink: 'https://github.com/mmvdesigner?tab=repositories',
+                imageUrl: '/projects/obras.png',
+                hint: 'construction management platform',
             },
             {
                 id: 3,
                 title: 'Loteamento Moradas Acaraú',
-                description: 'Landing page de alta performance otimizada para SEO e conversão, responsável por gerar mais de 150 leads qualificados e impulsionar vendas reais de lotes na região.',
-                technologies: ['Next.js', 'Firebase', 'E-mailjs', 'Tailwind'],
+                problem: 'Vendas de lotes dependiam de divulgação sem página própria para captar interessados e receber contatos.',
+                solution: 'Página de captação rápida, pensada para celular, com formulário de interesse e contato direto com o corretor.',
+                technologies: ['Next.js', 'Firebase', 'Tailwind'],
                 demoLink: 'https://moradasacarau.clebertonsilvacorretor.com.br/',
                 codeLink: 'https://github.com/mmvdesigner?tab=repositories',
-                imageUrl: 'https://i.ibb.co/SDmyDm96/screencapture-moradasacarau-home.png',
-                hint: 'landpage',
+                imageUrl: '/projects/moradas.png',
+                hint: 'landing page for land development',
             },
             {
                 id: 4,
-                title: 'SysZmPescados',
-                description: 'Plataforma administrativa robusta para a gestão inteligente de pescados e embarcações comerciais, reduzindo perdas operacionais e otimizando o controle de estoque em 20%.',
-                technologies: ['PHP', 'MySQL', 'CodeIgniter'],
+                title: 'Laboratório de agentes de IA',
+                problem: 'Estudar, com método, onde agentes de IA ajudam de verdade e onde eles só atrapalham, sem promessa de ganho fácil.',
+                solution: 'Experimentos com agentes especializados, regras determinísticas decidindo e a IA atuando como filtro e organizadora, sempre em ambiente de teste.',
+                technologies: ['Python', 'React', 'Supabase', 'Agentes de IA'],
                 demoLink: '',
                 codeLink: 'https://github.com/mmvdesigner?tab=repositories',
-                imageUrl: 'https://i.ibb.co/TM0JjRg2/screencapture-syszmpescados.png',
-                hint: 'admin platform',
+                imageUrl: '/quant_mind.png',
+                hint: 'AI agents laboratory dashboard',
             },
         ],
-        viewAllButtonText: "Ver todos os projetos",
+        viewAllButtonText: "Ver repositórios no GitHub",
         viewAllButtonLink: "https://github.com/mmvdesigner?tab=repositories"
     },
-    experience: {
-        title: "Experiência Profissional",
-        description: "Mais de 5 anos construindo soluções inovadoras e liderando projetos de alta complexidade.",
-        experiences: [
+    faq: {
+        title: "Perguntas frequentes",
+        description: "As dúvidas que todo dono de negócio faz antes de automatizar o atendimento.",
+        items: [
             {
                 id: 1,
-                company: 'FreelanceHub',
-                position: 'Desenvolvedor Freelancer',
-                period: 'Jan 2019 - Mai 2020',
-                location: 'Trabalho Remoto',
-                employmentType: 'Freelancer',
-                description: 'Desenvolvimento de soluções personalizadas para pequenas e médias empresas. Foco em e-commerce e automação de processos.',
-                achievements: {
-                    title: 'Principais Conquistas:',
-                    items: [
-                        'Completou 40+ projetos freelance',
-                        'Avaliação média 4.9/5 em plataformas',
-                        'Desenvolveu 8 lojas online',
-                        'Automação que economizou 200h/mês'
-                    ]
-                },
-                technologies: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL']
+                question: "Preciso trocar o número de WhatsApp da empresa?",
+                answer: "Não. O atendente é configurado para trabalhar com o atendimento da sua empresa sem você perder seu número nem seu histórico de clientes. Na conversa inicial eu confirmo o caminho certo para o seu caso.",
             },
             {
                 id: 2,
-                company: 'StartupX',
-                position: 'Full Stack Developer',
-                period: 'Mar 2021 - Dez 2022',
-                location: 'Rio de Janeiro, RJ',
-                employmentType: 'Híbrido',
-                description: 'Desenvolvimento de plataforma SaaS completa desde o MVP até a escala de 10k+ usuários. Foco em performance e experiência do usuário.',
-                achievements: {
-                    title: 'Principais Conquistas:',
-                    items: [
-                        'Desenvolveu MVP em 3 meses',
-                        'Escalou aplicação para 10k+ usuários',
-                        'Reduziu tempo de carregamento em 60%',
-                        'Implementou sistema de pagamentos'
-                    ]
-                },
-                technologies: ['Next.js', 'PostgreSQL', 'Stripe', 'Vercel', 'Redis']
+                question: "E se a IA responder algo errado?",
+                answer: "Por isso existe o teste com a sua equipe antes de ir ao ar e o acompanhamento das primeiras conversas. Além disso, o atendente é configurado com limites: no que ele não tem certeza, ele chama uma pessoa em vez de inventar resposta.",
             },
             {
                 id: 3,
-                company: 'Tech Innovation Labs',
-                position: 'Senior Full Stack Developer',
-                period: 'Jan 2023 - Presente',
-                location: 'São Paulo, SP',
-                employmentType: 'Remoto',
-                description: 'Liderando o desenvolvimento de aplicações web modernas com React 18 e Node.js. Responsável pela arquitetura de microserviços e implementação de CI/CD.',
-                achievements: {
-                    title: 'Principais Conquistas:',
-                    items: [
-                        'Aumentou performance das aplicações em 40%',
-                        'Liderou equipe de 5 desenvolvedores',
-                        'Implementou testes automatizados (95% cobertura)',
-                        'Migrou arquitetura para microserviços'
-                    ]
-                },
-                technologies: ['React', 'TypeScript', 'Node.js', 'AWS', 'Docker', 'GraphQL']
+                question: "A IA vai substituir minha equipe?",
+                answer: "Não. Ela assume o repetitivo: responder horário, preço, agendar e confirmar. Sua equipe fica com o que gera venda e confiança: fechar, cuidar do cliente e resolver o caso difícil.",
             },
-        ]
+            {
+                id: 4,
+                question: "Quanto tempo leva para implantar?",
+                answer: "O piloto é pensado para sair do papel em dias, não meses: conversa inicial, configuração, teste com a equipe e entrada no ar acompanhada. O prazo exato depende das regras e da agenda do seu negócio, e fica fechado na proposta.",
+            },
+            {
+                id: 5,
+                question: "Funciona para o meu tipo de negócio?",
+                answer: "Se sua empresa recebe clientes pelo WhatsApp e perde venda por demora, fila ou falta de resposta fora do horário, provavelmente sim. Clínicas, pet shops, hospitais veterinários e empresas de serviço são os casos mais diretos. Na demonstração você vê o fluxo do seu segmento antes de decidir.",
+            },
+            {
+                id: 6,
+                question: "Quanto custa?",
+                answer: "O piloto tem escopo fechado e preço apresentado na proposta, depois da conversa de 15 minutos e da demonstração. Você só decide depois de ver funcionando no seu cenário, sem compromisso.",
+            },
+        ],
     },
     contact: {
-        title: "Vamos Trabalhar Juntos",
-        description: "Pronto para automatizar processos e desenvolver sistemas inteligentes na sua empresa? Vamos conversar.",
+        title: "Vamos tirar seu cliente da espera?",
+        description: "Me chama no WhatsApp, me conta como seu atendimento funciona hoje e eu te mostro a demonstração do seu segmento. Sem compromisso.",
+        whatsapp: {
+            title: "Caminho mais rápido: WhatsApp",
+            description: "A mensagem já vai preenchida. É só enviar e eu respondo com a demonstração e os próximos passos.",
+            buttonText: "Pedir demonstração no WhatsApp",
+            link: wa("Olá, Messias! Vi seu site e quero ver a demonstração do atendente de IA no WhatsApp para o meu negócio."),
+        },
         info: {
-            title: "Entre em Contato",
+            title: "Outros canais",
             email: { label: "Email", address: "mvdevfullstack@gmail.com" },
-            phone: { label: "Telefone", number: "+55 (88) 99938-2994" },
-            location: { label: "Localização", value: "Acaraú-CE, Brasil" },
+            phone: { label: "WhatsApp", number: "+55 (88) 99938-2994" },
+            location: { label: "Atendimento", value: "Remoto, todo o Brasil · Acaraú-CE" },
         },
         form: {
             fields: [
-                { name: "nome", label: "Nome", type: "text", placeholder: "Seu nome completo" },
+                { name: "nome", label: "Nome", type: "text", placeholder: "Seu nome" },
                 { name: "email", label: "Email", type: "email", placeholder: "seuemail@exemplo.com" },
-                { name: "subject", label: "Assunto", type: "text", placeholder: "Assunto da mensagem" },
-                { name: "mensagem", label: "Sua mensagem", type: "textarea", placeholder: "Conte-me como posso ajudar..." },
+                { name: "subject", label: "Tipo de negócio", type: "text", placeholder: "Ex.: clínica odontológica, pet shop..." },
+                { name: "mensagem", label: "Qual é a maior dor no seu atendimento hoje?", type: "textarea", placeholder: "Ex.: cliente chama fora do horário e ninguém responde..." },
             ],
-            submitButtonText: "Enviar Mensagem",
+            submitButtonText: "Enviar mensagem",
             success: {
-                title: "Mensagem Enviada!",
-                message: "Obrigado por entrar em contato. Retornarei em breve!"
-            }
+                title: "Mensagem enviada!",
+                message: "Obrigado pelo contato. Retorno em breve. Se for urgente, chama no WhatsApp."
+            },
+            privacyNote: "Seus dados são usados só para responder este contato. Nada é compartilhado com terceiros.",
         },
         tip: {
-            title: "Dica Rápida",
-            description: "Diga-me quais processos manuais ou repetitivos estão consumindo tempo na sua empresa para que eu possa propor a automação ou IA ideal."
+            title: "Para a conversa render",
+            description: "Me conta três coisas: seu tipo de negócio, quantas mensagens recebe por dia no WhatsApp e onde o atendimento mais trava. Com isso eu já te mostro o fluxo certo."
         }
     },
     footer: {
         brandName: "mvdevfullstack",
-        shortDescription: "Desenvolvedor Full Stack & Especialista em Automações de IA focado em impulsionar eficiência.",
+        shortDescription: "Atendentes de IA no WhatsApp e sistemas sob medida para empresas que não querem deixar cliente esperando.",
         quickLinks: {
-            title: "Links Rápidos",
+            title: "Navegação",
             links: [
-                { href: "#sobre", label: "Sobre" },
-                { href: "#habilidades", label: "Habilidades" },
+                { href: "#servicos", label: "Serviços" },
+                { href: "#demos", label: "Demonstrações" },
+                { href: "#como-funciona", label: "Como funciona" },
                 { href: "#projetos", label: "Projetos" },
                 { href: "#contato", label: "Contato" },
             ]
@@ -244,8 +374,10 @@ export const portfolioData: PortfolioData = {
         socialLinks: {
             title: "Conecte-se",
             links: [
-                { name: "github", url: "https://github.com/mmvdesigner" },
-                { name: "linkedin", url: "https://linkedin.com/in/messiasvasconcelos" }
+                { name: "instagram", url: "https://www.instagram.com/mvdevfullstack", label: "Instagram" },
+                { name: "facebook", url: "https://www.facebook.com/profile.php?id=1549301851", label: "Facebook" },
+                { name: "github", url: "https://github.com/mmvdesigner", label: "GitHub" },
+                { name: "linkedin", url: "https://linkedin.com/in/messiasvasconcelos", label: "LinkedIn" }
             ]
         },
         copyright: "mvdevfullstack. Todos os direitos reservados."
