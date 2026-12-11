@@ -37,24 +37,33 @@ export default function Header({ activeSection, sectionRefs }: HeaderProps) {
         </Link>
         
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center space-x-8">
+        <nav className="hidden lg:flex items-center space-x-7">
           {navItems.map((item) => (
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}
-              className={`capitalize text-muted-foreground hover:text-foreground transition-colors ${
+              className={`text-muted-foreground hover:text-foreground transition-colors ${
                 activeSection === item.id ? '!text-foreground font-medium' : ''
               }`}
             >
               {item.label}
             </button>
           ))}
+          <a
+            href={portfolioData.header.cta.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-gradient-to-r from-blue-500 to-primary text-white text-sm font-medium px-4 py-2 rounded-lg hover:opacity-90 transition-opacity"
+          >
+            {portfolioData.header.cta.text}
+          </a>
         </nav>
         
         {/* Mobile menu button */}
-        <button 
-          className="md:hidden text-foreground"
+        <button
+          className="lg:hidden text-foreground"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label="Abrir menu"
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -62,18 +71,26 @@ export default function Header({ activeSection, sectionRefs }: HeaderProps) {
       
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <nav className="md:hidden bg-background border-t border-border py-4 px-4 flex flex-col space-y-4">
+        <nav className="lg:hidden bg-background border-t border-border py-4 px-4 flex flex-col space-y-4">
           {navItems.map((item) => (
             <button
               key={item.id}
               onClick={() => scrollToSection(item.id)}
-              className={`capitalize text-left py-2 text-muted-foreground hover:text-foreground transition-colors ${
+              className={`text-left py-2 text-muted-foreground hover:text-foreground transition-colors ${
                 activeSection === item.id ? '!text-foreground font-medium' : ''
               }`}
             >
               {item.label}
             </button>
           ))}
+          <a
+            href={portfolioData.header.cta.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-gradient-to-r from-blue-500 to-primary text-white font-medium px-4 py-3 rounded-lg text-center"
+          >
+            {portfolioData.header.cta.text}
+          </a>
         </nav>
       )}
     </header>

@@ -3,6 +3,7 @@ export interface PortfolioData {
     meta: {
         title: string;
         description: string;
+        url: string;
     };
     header: {
         brandName: string;
@@ -10,13 +11,17 @@ export interface PortfolioData {
             id: string;
             label: string;
         }[];
+        cta: {
+            text: string;
+            link: string;
+        };
     };
     hero: {
+        eyebrow: string;
         headline: {
             line1: string;
             line2: string;
             line3: string;
-            line4: string;
         };
         subheadline: string;
         ctaButtons: {
@@ -29,12 +34,59 @@ export interface PortfolioData {
                 scrollTo: string;
             };
         };
-        codeBlock: {
-            fileName: string;
-            variable: string;
-            name: string;
-            skills: string[];
-            passion: string;
+        trustPoints: string[];
+        chatDemo: {
+            title: string;
+            note: string;
+            messages: {
+                from: "cliente" | "ia" | "equipe";
+                time: string;
+                text: string;
+            }[];
+        };
+    };
+    services: {
+        title: string;
+        description: string;
+        items: {
+            id: number;
+            icon: string;
+            title: string;
+            audience: string;
+            description: string;
+            deliverables: string[];
+            ctaText: string;
+            ctaLink: string;
+            featured?: boolean;
+            badge?: string;
+        }[];
+    };
+    demos: {
+        title: string;
+        description: string;
+        items: {
+            id: number;
+            segment: string;
+            title: string;
+            scenario: string;
+            steps: string[];
+            ctaLink: string;
+        }[];
+        note: string;
+    };
+    howItWorks: {
+        title: string;
+        description: string;
+        steps: {
+            id: number;
+            title: string;
+            description: string;
+        }[];
+        aiLimits: {
+            doesTitle: string;
+            does: string[];
+            neverTitle: string;
+            never: string[];
         };
     };
     about: {
@@ -52,32 +104,13 @@ export interface PortfolioData {
     skills: {
         title: string;
         description: string;
-        categories: {
-            frontend: {
-                title: string;
-                skills: {
-                    id: number;
-                    name: string;
-                    level: string;
-                }[];
-            };
-            backend: {
-                title: string;
-                skills: {
-                    id: number;
-                    name: string;
-                    level: string;
-                }[];
-            };
-            devops: {
-                title: string;
-                tools: string[];
-            };
-            ai_automation: {
-                title: string;
-                tools: string[];
-            };
-        };
+        groups: {
+            id: number;
+            icon: string;
+            title: string;
+            outcome: string;
+            tools: string[];
+        }[];
     };
     projects: {
         title: string;
@@ -85,7 +118,8 @@ export interface PortfolioData {
         projects: {
             id: number;
             title: string;
-            description: string;
+            problem: string;
+            solution: string;
             technologies: string[];
             demoLink: string;
             codeLink: string;
@@ -95,27 +129,24 @@ export interface PortfolioData {
         viewAllButtonText: string;
         viewAllButtonLink: string;
     };
-    experience: {
+    faq: {
         title: string;
         description: string;
-        experiences: {
+        items: {
             id: number;
-            company: string;
-            position: string;
-            period: string;
-            location: string;
-            employmentType: string;
-            description: string;
-            achievements: {
-                title: string;
-                items: string[];
-            };
-            technologies: string[];
+            question: string;
+            answer: string;
         }[];
     };
     contact: {
         title: string;
         description: string;
+        whatsapp: {
+            title: string;
+            description: string;
+            buttonText: string;
+            link: string;
+        };
         info: {
             title: string;
             email: {
@@ -143,6 +174,7 @@ export interface PortfolioData {
                 title: string;
                 message: string;
             };
+            privacyNote: string;
         };
         tip: {
             title: string;
@@ -164,6 +196,7 @@ export interface PortfolioData {
             links: {
                 name: string;
                 url: string;
+                label: string;
             }[];
         };
         copyright: string;
