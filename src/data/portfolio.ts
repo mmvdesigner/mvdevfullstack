@@ -267,7 +267,7 @@ export const portfolioData: PortfolioData = {
                 title: 'ForexJournal — diário de trading',
                 problem: 'Operar sem registrar é repetir o mesmo erro sem perceber: o resultado aparece, mas a causa fica escondida.',
                 solution: 'Diário feito para traders: registre suas operações, entenda seus resultados e construa consistência trade por trade, com os registros protegidos e vinculados à sua conta.',
-                technologies: ['Diário de trading', 'Gestão de risco'],
+                technologies: ['Next.js', 'React', 'Supabase', 'Recharts'],
                 demoLink: '',
                 codeLink: 'https://github.com/mmvdesigner?tab=repositories',
                 imageUrl: '/projects/forex-journal.png',
